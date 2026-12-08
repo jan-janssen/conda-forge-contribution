@@ -1105,3 +1105,6 @@ Designed by [colorlib](https://colorlib.com/wp/template/responsive-table-v2/).
 | [pyccapt](https://anaconda.org/conda-forge/pyccapt) | [![conda](https://anaconda.org/conda-forge/pyccapt/badges/downloads.svg)](https://anaconda.org/conda-forge/pyccapt) |
 | [fst](https://anaconda.org/conda-forge/fst) | [![conda](https://anaconda.org/conda-forge/fst/badges/downloads.svg)](https://anaconda.org/conda-forge/fst) |
 | [pfst](https://anaconda.org/conda-forge/pfst) | [![conda](https://anaconda.org/conda-forge/pfst/badges/downloads.svg)](https://anaconda.org/conda-forge/pfst) |
+| [semantic-schemas](https://anaconda.org/conda-forge/semantic-schemas) | [![conda](https://anaconda.org/conda-forge/semantic-schemas/badges/downloads.svg)](https://anaconda.org/conda-forge/semantic-schemas) |
+| [grace-runtime](https://anaconda.org/conda-forge/grace-runtime) | [![conda](https://anaconda.org/conda-forge/grace-runtime/badges/downloads.svg)](https://anaconda.org/conda-forge/grace-runtime) |
+| [jsonata-python](https://anaconda.org/conda-forge/jsonata-python) | [![conda](https://anaconda.org/conda-forge/jsonata-python/badges/downloads.svg)](https://anaconda.org/conda-forge/jsonata-python) |
