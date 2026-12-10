@@ -1087,3 +1087,5 @@
 | [semantic-schemas](https://anaconda.org/conda-forge/semantic-schemas) | [![conda](https://anaconda.org/conda-forge/semantic-schemas/badges/downloads.svg)](https://anaconda.org/conda-forge/semantic-schemas) |
 | [grace-runtime](https://anaconda.org/conda-forge/grace-runtime) | [![conda](https://anaconda.org/conda-forge/grace-runtime/badges/downloads.svg)](https://anaconda.org/conda-forge/grace-runtime) |
 | [jsonata-python](https://anaconda.org/conda-forge/jsonata-python) | [![conda](https://anaconda.org/conda-forge/jsonata-python/badges/downloads.svg)](https://anaconda.org/conda-forge/jsonata-python) |
+| [fastatomstruct](https://anaconda.org/conda-forge/fastatomstruct) | [![conda](https://anaconda.org/conda-forge/fastatomstruct/badges/downloads.svg)](https://anaconda.org/conda-forge/fastatomstruct) |
+| [torch-sim-atomistic](https://anaconda.org/conda-forge/torch-sim-atomistic) | [![conda](https://anaconda.org/conda-forge/torch-sim-atomistic/badges/downloads.svg)](https://anaconda.org/conda-forge/torch-sim-atomistic) |
